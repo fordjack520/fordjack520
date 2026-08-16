@@ -39,7 +39,7 @@
 
   > ***NixOS Build***
   > 
-  > <img height="20" alt="GNOME" src="https://img.shields.io/badge/GNOME-%234A86CF.svg?style=for-the-badge&logo=gnome&logoColor=white" />
+  > <img height="20" alt="Hyprland" src="https://img.shields.io/badge/Hyprland-%2358E1FF.svg?style=for-the-badge&logo=hyprland&logoColor=black" />
 </details>
 
 <details open>
@@ -53,7 +53,7 @@
   <summary><h3>Terminal Suite</h3></summary>
   
   ![Alacritty](https://img.shields.io/badge/alacritty-%23F46D01.svg?style=for-the-badge&logo=alacritty&logoColor=white)
-  ![Fish](https://img.shields.io/badge/Fish-logo?style=for-the-badge&logo=fish%20shell&logoColor=bright-green&color=grey)
+  ![Zsh](https://img.shields.io/badge/zsh-white?style=for-the-badge&logo=zsh)
   ![tmux](https://img.shields.io/badge/tmux-%23000000.svg?style=for-the-badge&logo=tmux&logoColor=%231BB91F)
 </details>
 
