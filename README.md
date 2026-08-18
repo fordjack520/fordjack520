@@ -28,6 +28,7 @@
   > <img height="20" alt="NumPy" src="https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
   > <img height="20" alt="Pandas" src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
   > <img height="20" alt="Jupyter" src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white" />
+  > <img height="20" alt="Pandoc" src="https://img.shields.io/badge/Pandoc-logo?style=for-the-badge&logo=pandoc&labelColor=ffeedd&color=ffeedd" />
 </details>
 
 <details open>
@@ -39,22 +40,29 @@
 
   > ***NixOS Build***
   > 
-  > <img height="20" alt="Hyprland" src="https://img.shields.io/badge/Hyprland-%2358E1FF.svg?style=for-the-badge&logo=hyprland&logoColor=black" />
+  > <a href="https://hypr.land/"><img height="20" alt="Hyprland" src="https://img.shields.io/badge/Hyprland-%2358E1FF.svg?style=for-the-badge&logo=hyprland&logoColor=black" /></a>
+  > <a href="https://waybar.net/"><img height="20" alt="Waybar" src="https://img.shields.io/badge/waybar-f1c40f?style=for-the-badge" /></a>
+  > <a href="https://yazi-rs.github.io/"><img height="20" alt="Yazi" src="https://img.shields.io/badge/yazi-f68c35?style=for-the-badge" /></a>
+  > <a href="https://codeberg.org/dnkl/fuzzel"><img height="20" alt="Fuzzel" src="https://img.shields.io/badge/fuzzel-fdf7e6?style=for-the-badge" /></a>
+  > <a href="https://nix-community.github.io/stylix/"><img height="20" alt="Stylix" src="https://img.shields.io/badge/stylix-1e2030?style=for-the-badge" /></a>
+
 </details>
 
 <details open>
   <summary><h3>Editors</h3></summary>
   
-  ![Neovim](https://img.shields.io/badge/neovim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white)
-  ![VS Code](https://img.shields.io/badge/VS%20Code-logo?style=for-the-badge&logo=vscodium&logoColor=white&color=0078D4)
+  [![Neovim](https://img.shields.io/badge/neovim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white)](https://neovim.io/)
+  ![VS Code](https://img.shields.io/badge/VS%20Codium-logo?style=for-the-badge&logo=vscodium&logoColor=white&color=0078D4)
 </details>
 
 <details open>
   <summary><h3>Terminal Suite</h3></summary>
   
-  ![Alacritty](https://img.shields.io/badge/alacritty-%23F46D01.svg?style=for-the-badge&logo=alacritty&logoColor=white)
-  ![Zsh](https://img.shields.io/badge/zsh-white?style=for-the-badge&logo=zsh)
-  ![tmux](https://img.shields.io/badge/tmux-%23000000.svg?style=for-the-badge&logo=tmux&logoColor=%231BB91F)
+  [![Alacritty](https://img.shields.io/badge/alacritty-%23F46D01.svg?style=for-the-badge&logo=alacritty&logoColor=white)](https://alacritty.org/)
+  [![Zsh](https://img.shields.io/badge/zsh-white?style=for-the-badge&logo=zsh)](https://www.zsh.org/)
+  [![Oh My Zsh](https://img.shields.io/badge/oh--my--zsh-c5d928?style=for-the-badge)](https://ohmyz.sh/)
+  [![Starship](https://img.shields.io/badge/starship-%23DD0B78.svg?style=for-the-badge&logo=starship&logoColor=white)](https://starship.rs/)
+  [![tmux](https://img.shields.io/badge/tmux-%23000000.svg?style=for-the-badge&logo=tmux&logoColor=%231BB91F)](https://tmux.app/)
 </details>
 
 ---
