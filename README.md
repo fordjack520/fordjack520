@@ -36,7 +36,7 @@
   
   [![NixOS](https://img.shields.io/badge/NIX%20OS-%235277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white)](https://nixos.org/)
   ![Ubuntu](https://img.shields.io/badge/Ubuntu-%23E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white)
-  ![Windows 11](https://img.shields.io/badge/Windows%2011-logo?style=for-the-badge&logoSize=white&color=0078D4) :vomiting_face:
+  ![Windows 11](https://img.shields.io/badge/%F0%9F%A4%AE%20Windows%2011-0078D4?style=for-the-badge)
 
   > ***NixOS Build***
   > 
