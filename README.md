@@ -21,13 +21,21 @@
   ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
   ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
   ![Hugo](https://img.shields.io/badge/hugo-%23FF4088.svg?style=for-the-badge&logo=hugo&logoColor=white)
-  ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-  ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
   
+  > ***General Scientific Programming/ML***
+  > 
   > <img height="20" alt="Anaconda" src="https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white" />
   > <img height="20" alt="NumPy" src="https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
   > <img height="20" alt="Pandas" src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
+  > <img height="20" alt="Keras" src="https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=keras&logoColor=white" />
+  > <img height="20" alt="PyTorch" src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white" />
   > <img height="20" alt="Jupyter" src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white" />
+  
+  > ***Documentation/Scientific Communication***
+  >
+  > <img height="20" alt="Markdown" src="https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white" />
+  > <img height="20" alt="LaTeX" src="https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white" />
+  > <img height="20" alt="Mermaid" src="https://img.shields.io/badge/Mermaid-FF3670?style=for-the-badge&logo=mermaid&logoColor=white" />
   > <img height="20" alt="Pandoc" src="https://img.shields.io/badge/Pandoc-logo?style=for-the-badge&logo=pandoc&labelColor=ffeedd&color=ffeedd" />
 </details>
 
@@ -52,13 +60,14 @@
   <summary><h3>Editors</h3></summary>
   
   [![Neovim](https://img.shields.io/badge/neovim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white)](https://neovim.io/)
-  ![VS Code](https://img.shields.io/badge/VS%20Codium-logo?style=for-the-badge&logo=vscodium&logoColor=white&color=0078D4)
+  [![Zed](https://img.shields.io/badge/zed-%23084CCF.svg?style=for-the-badge&logo=zedindustries&logoColor=white)](https://zed.dev)
+  ![VS Codium](https://img.shields.io/badge/VS%20Codium-logo?style=for-the-badge&logo=vscodium&logoColor=white&color=0078D4)
 </details>
 
 <details open>
   <summary><h3>Terminal Suite</h3></summary>
   
-  [![Alacritty](https://img.shields.io/badge/alacritty-%23F46D01.svg?style=for-the-badge&logo=alacritty&logoColor=white)](https://alacritty.org/)
+  [![Kitty](https://img.shields.io/badge/kitty-black.svg?style=for-the-badge&logo=kitty&logoColor=784421)](https://sw.kovidgoyal.net/kitty/)
   [![Zsh](https://img.shields.io/badge/zsh-white?style=for-the-badge&logo=zsh)](https://www.zsh.org/)
   [![Oh My Zsh](https://img.shields.io/badge/oh--my--zsh-c5d928?style=for-the-badge)](https://ohmyz.sh/)
   [![Starship](https://img.shields.io/badge/starship-%23DD0B78.svg?style=for-the-badge&logo=starship&logoColor=white)](https://starship.rs/)
